@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery | The Brick &amp; Tile Co. &mdash; Mohali, Punjab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=10" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="app.js?v=10" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="msme-badge"><i data-lucide="shield-check"></i> MSME: UDYAM-PB-20-0146565</span>
+        <span class="top-divider"></span>
+        <span class="top-loc"><i data-lucide="map-pin"></i> Village Behra, Tehsil Dera Bassi, SAS Nagar (Mohali), Punjab &ndash; 140507</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+917087727997" class="top-phone"><i data-lucide="phone"></i> +91 7087727997</a>
+        <a href="tel:+919779619685" class="top-phone"><i data-lucide="phone-call"></i> +91 9779619685</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark"><span class="brick-icon"></span></div>
+        <div class="brand-text">
+          <span class="brand-name">THE BRICK <span class="accent">&amp;</span> TILE CO.</span>
+          <span class="brand-tagline">Building Dreams... Stronger Together</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+                <div class="nav-dropdown" id="nav-products-dropdown">
+          <button type="button" class="nav-drop-btn" aria-expanded="false">
+            <span>Products</span>
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="nav-drop-menu">
+            <a href="product-bricks.html">All Types of Bricks</a>
+            <a href="product-hollow-solid.html">Hollow &amp; Solid Bricks</a>
+            <a href="product-wall-floor-tiles.html">Wall &amp; Floor Tiles</a>
+            <a href="product-bath-kitchen-tiles.html">Bathroom &amp; Kitchen Tiles</a>
+            <a href="product-boundary-bricks.html">Boundary Wall Bricks</a>
+            <a href="product-exterior-cladding.html">Exterior Wall Cladding</a>
+            <a href="product-marble-granite.html">Marble &amp; Granite</a>
+            <a href="product-site-essentials.html">Cement, Sand &amp; Adhesives</a>
+            <div class="nav-drop-divider"></div>
+            <a href="products.html" class="nav-drop-all"><span>View All Products</span> <span>&rarr;</span></a>
+          </div>
+        </div>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="projects.html">Projects &amp; Estimator</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://wa.me/917087727997?text=Hello%20The%20Brick%20%26%20Tile%20Co.%2C%20I%20saw%20your%20gallery%20and%20want%20a%20quote." target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <i data-lucide="message-circle"></i><span>WhatsApp Quote</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Material Gallery</span></div>
+      <h1>Architectural <span class="text-gradient">Material Gallery</span></h1>
+      <p>Click any photograph to inspect textures in full-screen lightbox view &mdash; covering bricks, hollow blocks, tiles, marble, granite, exterior cladding, and site essentials.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">FILTER BY COLLECTION</span>
+          <h2>Explore <span class="text-gradient">10+ Curated Visuals</span></h2>
+        </div>
+        <div class="filter-pills" id="gallery-filters">
+          <button class="filter-pill active" data-filter="all">All Photos</button>
+          <button class="filter-pill" data-filter="bricks">Bricks &amp; Masonry</button>
+          <button class="filter-pill" data-filter="tiles">Tiles &amp; Stone</button>
+          <button class="filter-pill" data-filter="cladding">Cladding &amp; Projects</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="bricks">
+          <img src="assets/red-clay-bricks.jpg" alt="Kiln Red Clay & Wire-Cut Bricks" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Bricks &amp; Masonry</span><h4>Kiln Red Clay &amp; Wire-Cut Bricks</h4></div>
+        </div>
+        <div class="gallery-item" data-category="bricks">
+          <img src="assets/bricks-hollow-solid.jpg" alt="Hollow & Solid Bricks" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Bricks &amp; Masonry</span><h4>Multi-Cell Hollow &amp; Solid Bricks</h4></div>
+        </div>
+        <div class="gallery-item" data-category="bricks">
+          <img src="assets/boundary-wall-bricks.jpg" alt="Boundary Wall Bricks" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Bricks &amp; Masonry</span><h4>Estate Perimeter Boundary Wall Bricks</h4></div>
+        </div>
+        <div class="gallery-item" data-category="tiles">
+          <img src="assets/tiles-marble-granite.jpg" alt="Wall & Floor Tiles" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Tiles &amp; Stone</span><h4>Large-Format Wall &amp; Floor Tiles</h4></div>
+        </div>
+        <div class="gallery-item" data-category="tiles">
+          <img src="assets/bathroom-kitchen-tiles.jpg" alt="Bathroom & Kitchen Tiles" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Tiles &amp; Stone</span><h4>Anti-Skid Bathroom &amp; Kitchen Tiles</h4></div>
+        </div>
+        <div class="gallery-item" data-category="tiles">
+          <img src="assets/marble-granite-slabs.jpg" alt="Marble & Granite Slabs" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Tiles &amp; Stone</span><h4>Bookmatched Marble &amp; Black Granite</h4></div>
+        </div>
+        <div class="gallery-item" data-category="cladding">
+          <img src="assets/exterior-cladding.jpg" alt="Exterior Wall Cladding" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Cladding &amp; Projects</span><h4>Residential Exterior Wall Cladding</h4></div>
+        </div>
+        <div class="gallery-item" data-category="cladding">
+          <img src="assets/commercial-plaza.jpg" alt="Commercial Plaza Cladding & Paving" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Cladding &amp; Projects</span><h4>Commercial Showroom Facade &amp; Tiles</h4></div>
+        </div>
+        <div class="gallery-item" data-category="cladding">
+          <img src="assets/hero-materials.jpg" alt="Architectural Brick & Stone Ensemble" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Cladding &amp; Projects</span><h4>Golden Hour Clay &amp; Stone Cladding</h4></div>
+        </div>
+        <div class="gallery-item" data-category="cladding">
+          <img src="assets/construction-essentials.jpg" alt="Cement, Tile Adhesive, Sand & Aggregates" />
+          <span class="gallery-zoom-badge"><i data-lucide="maximize-2"></i></span>
+          <div class="gallery-overlay"><span class="g-cat">Site Essentials</span><h4>Cement, Adhesives, Sand &amp; Aggregates</h4></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="btc-lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lb-close" aria-label="Close lightbox"><i data-lucide="x"></i></button>
+      <img id="lb-img" src="" alt="Material Preview" />
+      <div class="lightbox-caption">
+        <div>
+          <span class="mono-label" id="lb-cat">MATERIAL</span>
+          <h4 id="lb-title">Showcase</h4>
+        </div>
+        <a href="contact.html" class="btn btn-primary btn-sm"><span>Get Quote</span> <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h4>THE BRICK &amp; TILE CO.</h4>
+        <p>Building Dreams... Stronger Together &bull; Est. 2023</p>
+        <p class="footer-msme">MSME Registration: UDYAM-PB-20-0146565</p>
+      </div>
+      <div class="footer-info">
+        <p><i data-lucide="map-pin"></i> Village Behra, Tehsil Dera Bassi, SAS Nagar (Mohali), Punjab &ndash; 140507</p>
+        <p><i data-lucide="phone"></i> <a href="tel:+917087727997">+91 7087727997</a> &nbsp;|&nbsp; <a href="tel:+919779619685">+91 9779619685</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2023&ndash;2026 The Brick &amp; Tile Co. All rights reserved.</span>
+        <span>Owners: Sobha Singh &amp; Ronki Singh</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CHATBOT -->
+  <div class="chatbot-wrapper" id="btc-chatbot">
+    <button class="chatbot-fab" id="chatbot-toggle" aria-label="Open Brick & Tile Assistant">
+      <span class="fab-ping"></span><i data-lucide="message-circle"></i><span class="fab-label">WhatsApp</span>
+    </button>
+    <div class="chatbot-window" id="chatbot-window" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-agent-info">
+          <div class="chat-avatar"><i data-lucide="hard-hat"></i></div>
+          <div><h4>The Brick &amp; Tile Co. WhatsApp</h4><span class="chat-status">&bull; Online &bull; Wholesale &amp; Retail Desk</span></div>
+        </div>
+        <button class="chat-close" id="chatbot-close" aria-label="Close chat"><i data-lucide="x"></i></button>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="msg msg-bot"><p>Namaste! Welcome to <strong>The Brick &amp; Tile Co.</strong> (Dera Bassi, Mohali). Main aapki kaise madad kar sakta hoon?</p><span class="msg-time">Just now</span></div>
+      </div>
+      <div class="chat-quick-chips" id="chat-chips">
+        <button class="chip" data-query="bricks">Bricks &amp; Hollow Blocks</button>
+        <button class="chip" data-query="tiles">Tiles, Marble &amp; Granite</button>
+        <button class="chip" data-query="cladding">Exterior Cladding</button>
+        <button class="chip" data-query="quote">ldquo;¦ Get Bulk Quote</button>
+        <button class="chip" data-query="location">ldquo; Address &amp; Owners</button>
+      </div>
+      <form class="chat-input-area" id="chat-form">
+        <input type="text" id="chat-input" placeholder="Ask about bricks, tiles, rates, delivery..." autocomplete="off" />
+        <button type="submit" aria-label="Send message"><i data-lucide="send"></i></button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
