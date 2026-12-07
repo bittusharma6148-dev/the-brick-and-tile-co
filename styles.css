@@ -2824,3 +2824,209 @@ body.has-transparent-nav .navbar.scrolled .nav-drop-btn:hover {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.22); }
 }
+
+
+/* ==========================================================================
+   MOBILE-FIRST DYNAMIC TYPOGRAPHY & RESPONSIVE POLISH (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  html {
+    font-size: 16.5px;
+  }
+
+  .top-bar {
+    font-size: 0.82rem;
+    padding: 0.55rem 0;
+  }
+
+  .brand-name {
+    font-size: 1.15rem;
+  }
+
+  .nav-links a,
+  .nav-drop-btn {
+    font-size: 1.08rem !important;
+    padding: 0.6rem 0;
+  }
+
+  body.has-transparent-nav .hero {
+    padding-top: 6.25rem;
+    padding-bottom: 3.5rem;
+    min-height: auto;
+  }
+
+  .hero-slide h1 {
+    font-size: clamp(2.3rem, 8.4vw, 3rem);
+    line-height: 1.12;
+  }
+
+  .hero-slide p {
+    font-size: 1.08rem;
+    line-height: 1.65;
+  }
+
+  .hero-typing-bar {
+    font-size: 0.96rem;
+    padding: 0.55rem 0.95rem;
+  }
+
+  .hero-tab-bar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+    margin-top: 2rem;
+  }
+
+  .ht-label {
+    font-size: 0.96rem;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+
+  .section-header h2,
+  .sector-top h2,
+  .estimator-header h2,
+  .about-content h2,
+  .page-hero h1 {
+    font-size: clamp(1.95rem, 6.8vw, 2.45rem);
+    line-height: 1.16;
+  }
+
+  .card-body h3,
+  .process-card h3,
+  .sector-slide h3 {
+    font-size: 1.32rem;
+  }
+
+  .card-body p,
+  .process-card p,
+  .sector-slide p,
+  .about-content p,
+  .testimonial-card p,
+  .faq-a p {
+    font-size: 1rem;
+    line-height: 1.68;
+  }
+
+  .faq-q {
+    font-size: 1.08rem;
+  }
+
+  .btn-lg,
+  .btn-full {
+    font-size: 1.02rem;
+    min-height: 48px;
+  }
+
+  .kpi-num {
+    font-size: 2.55rem;
+  }
+
+  .inspector-stage,
+  .ba-container {
+    height: 320px;
+  }
+
+  .reel-card {
+    width: 225px;
+    height: 160px;
+  }
+
+  .reel-card span {
+    font-size: 0.84rem;
+  }
+
+  /* Keep bottom floating pills clean & non-overlapping on narrow mobile screens */
+  .voice-greeting-pill {
+    left: 0.85rem;
+    bottom: 0.9rem;
+    padding: 0.62rem 0.95rem;
+    font-size: 0.82rem;
+  }
+
+  .chatbot-wrapper {
+    right: 0.85rem;
+    bottom: 0.9rem;
+  }
+
+  .chatbot-fab {
+    padding: 0.68rem 1.05rem;
+    font-size: 0.88rem;
+  }
+
+  .chatbot-window {
+    width: calc(100vw - 1.7rem);
+    height: 440px;
+    bottom: 3.8rem;
+  }
+}
+
+
+/* ==========================================================================
+   GLOBAL TYPOGRAPHY SCALE-UP: DESKTOP, TABLET & MOBILE READABILITY
+   ========================================================================== */
+html {
+  font-size: 17.5px;
+}
+
+.top-bar {
+  font-size: 0.85rem;
+}
+
+.nav-links a,
+.nav-drop-btn {
+  font-size: 0.98rem !important;
+}
+
+.hero-slide h1 {
+  font-size: clamp(2.75rem, 4.7vw, 4.25rem);
+}
+
+.hero-slide p {
+  font-size: 1.16rem;
+  line-height: 1.7;
+}
+
+.section-header h2,
+.sector-top h2,
+.estimator-header h2,
+.about-content h2,
+.page-hero h1 {
+  font-size: clamp(2.1rem, 3.5vw, 3rem);
+}
+
+.card-body h3,
+.process-card h3,
+.sector-slide h3 {
+  font-size: 1.35rem;
+}
+
+.card-body p,
+.process-card p,
+.sector-slide p,
+.about-content p,
+.testimonial-card p,
+.faq-a p,
+.trust-item p,
+.page-hero p {
+  font-size: 1.03rem;
+  line-height: 1.7;
+}
+
+.card-specs li,
+.spec-table,
+.footer-brand p,
+.footer-info p {
+  font-size: 0.94rem;
+}
+
+.faq-q {
+  font-size: 1.12rem;
+}
+
+@media (max-width: 992px) {
+  html {
+    font-size: 17px;
+  }
+}
