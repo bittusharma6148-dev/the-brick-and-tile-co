@@ -685,7 +685,7 @@ function initChatbot() {
       return `Hum <strong>Exterior Wall Cladding Materials</strong>, Outside Wall Cladding Bricks, Tile Bricks, plus <strong>Cement, Sand &amp; Aggregates</strong> supply karte hain residential, commercial aur industrial projects ke liye.${waLink('Hello, I need a quote for Exterior Wall Cladding & Construction Materials.')}`;
     }
     if (text.includes('location') || text.includes('address') || text.includes('owner') || text.includes('sobha') || text.includes('ronki') || text.includes('mohali')) {
-      return `<strong>The Brick &amp; Tile Co.</strong> (Est. 2023 • MSME: <code>UDYAM-PB-20-0146565</code>)<br>📍 Village Behra, Tehsil Dera Bassi, SAS Nagar (Mohali), Punjab – 140507<br>👤 Owner: <strong>Sobha Singh</strong> (+91 7087727997)<br>🤝 Partner: <strong>Ronki Singh</strong> (+91 9779619685)`;
+      return `<strong>The Brick &amp; Tile Co.</strong> (Est. 2023 • MSME: <code>UDYAM-PB-20-0146565</code>)<br>📍 Village Behra, Tehsil Dera Bassi, SAS Nagar (Mohali), Punjab – 140507<br>👤 Owner: <strong>Sobha Singh</strong> (+91 9779619685)<br>🤝 Partner: <strong>Ronki Singh</strong> (+91 7087727997)`;
     }
     if (text.includes('rate') || text.includes('price') || text.includes('quote') || text.includes('bulk') || text.includes('wholesale')) {
       return `Wholesale aur retail rates quantity aur delivery site (Dera Bassi / Mohali / Tricity) par depend karte hain. Apni requirement seedhe WhatsApp par bhejein for instant dispatch quote:${waLink(q)}`;
