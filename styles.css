@@ -3059,3 +3059,49 @@ html {
     font-size: 0.88rem;
   }
 }
+
+
+/* Mobile Hero Editorial Polish (Clean Logo Pill, Full-Bleed Hero & Circular WhatsApp) */
+@media (max-width: 768px) {
+  .top-bar {
+    display: none;
+  }
+  body.has-transparent-nav .navbar {
+    top: 0;
+    padding-top: 0.35rem;
+  }
+  .brand {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 0.42rem 0.78rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  }
+  body.has-transparent-nav .navbar .brand-name {
+    color: #0d1b2a !important;
+    font-size: 0.92rem;
+  }
+  body.has-transparent-nav .navbar .nav-actions .btn-primary {
+    display: none;
+  }
+  .hero-typing-bar {
+    display: none;
+  }
+  .hero-slide h1 {
+    font-size: clamp(2.45rem, 9.2vw, 3.15rem);
+    line-height: 1.08;
+  }
+  .chatbot-fab {
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    justify-content: center;
+  }
+  .chatbot-fab .fab-label,
+  .chatbot-fab .fab-ping {
+    display: none;
+  }
+  .voice-greeting-pill {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.8rem;
+  }
+}
