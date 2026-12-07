@@ -3030,3 +3030,32 @@ html {
     font-size: 17px;
   }
 }
+
+
+/* Mobile View Extra Polish: Compact Top Bar + Clean Lookbook */
+@media (max-width: 768px) {
+  .top-loc,
+  .top-divider {
+    display: none;
+  }
+  .top-bar-inner {
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  body.has-transparent-nav .navbar {
+    top: 32px;
+  }
+  body.has-transparent-nav .navbar.scrolled {
+    top: 0;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+  }
+  .gallery-overlay {
+    padding: 0.75rem;
+  }
+  .gallery-overlay h4 {
+    font-size: 0.88rem;
+  }
+}

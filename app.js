@@ -656,8 +656,10 @@ function initChatbot() {
   if (closeBtn) closeBtn.addEventListener('click', () => toggleChat(false));
   if (heroBtn) heroBtn.addEventListener('click', () => toggleChat(true));
 
-  // Auto-open chatbot whenever the website loads / refreshes
-  setTimeout(() => toggleChat(true), 550);
+  // Auto-open WhatsApp widget on desktop/tablet; keep mobile hero unobstructed
+  if (window.innerWidth > 768) {
+    setTimeout(() => toggleChat(true), 550);
+  }
 
   const appendMsg = (html, isUser = false) => {
     const div = document.createElement('div');
